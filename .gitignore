@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+/venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Log files
+*.log
+legaleeagle.log
+
+# Generated data and databases
+data/chroma_db/

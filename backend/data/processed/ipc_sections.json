@@ -1,0 +1,133 @@
+[
+  {
+    "section_number": "302",
+    "section_title": "Punishment for murder",
+    "chapter": "XVI",
+    "chapter_title": "Of Offences Affecting The Human Body",
+    "content": "Whoever commits murder shall be punished with death, or imprisonment for life, and shall also be liable to fine.",
+    "keywords": [
+      "murder",
+      "imprisonment",
+      "fine",
+      "liable",
+      "death"
+    ],
+    "cross_references": []
+  },
+  {
+    "section_number": "304",
+    "section_title": "Punishment for culpable homicide not amounting to murder",
+    "chapter": "XVI",
+    "chapter_title": "Of Offences Affecting The Human Body",
+    "content": "Whoever commits culpable homicide not amounting to murder shall be punished with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine, if the act by which the death is caused is done with the intention of causing death, or of causing such bodily injury as is likely to cause death.",
+    "keywords": [
+      "murder",
+      "imprisonment",
+      "fine",
+      "liable",
+      "intention",
+      "death"
+    ],
+    "cross_references": []
+  },
+  {
+    "section_number": "378",
+    "section_title": "Theft",
+    "chapter": "XVII",
+    "chapter_title": "Of Offences Against Property",
+    "content": "Whoever, intending to take dishonestly any moveable property out of the possession of any person without that person's consent, moves that property in order to such taking, is said to commit theft.",
+    "keywords": [
+      "theft",
+      "dishonestly"
+    ],
+    "cross_references": []
+  },
+  {
+    "section_number": "379",
+    "section_title": "Punishment for theft",
+    "chapter": "XVII",
+    "chapter_title": "Of Offences Against Property",
+    "content": "Whoever commits theft shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
+    "keywords": [
+      "theft",
+      "imprisonment",
+      "fine"
+    ],
+    "cross_references": []
+  },
+  {
+    "section_number": "420",
+    "section_title": "Cheating and dishonestly inducing delivery of property",
+    "chapter": "XVII",
+    "chapter_title": "Of Offences Against Property",
+    "content": "Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+    "keywords": [
+      "imprisonment",
+      "fine",
+      "liable",
+      "dishonestly"
+    ],
+    "cross_references": []
+  },
+  {
+    "section_number": "354",
+    "section_title": "Assault or criminal force to woman with intent to outrage her modesty",
+    "chapter": "XVI",
+    "chapter_title": "Of Offences Affecting The Human Body",
+    "content": "Whoever assaults or uses criminal force to any woman, intending to outrage or knowing it to be likely that he will thereby outrage her modesty, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+    "keywords": [
+      "assault",
+      "criminal",
+      "imprisonment",
+      "fine"
+    ],
+    "cross_references": []
+  },
+  {
+    "section_number": "363",
+    "section_title": "Punishment for kidnapping",
+    "chapter": "XVI",
+    "chapter_title": "Of Offences Affecting The Human Body",
+    "content": "Whoever kidnaps any person from India or from lawful guardianship, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+    "keywords": [
+      "imprisonment",
+      "fine",
+      "liable"
+    ],
+    "cross_references": []
+  },
+  {
+    "section_number": "406",
+    "section_title": "Punishment for criminal breach of trust",
+    "chapter": "XVII",
+    "chapter_title": "Of Offences Against Property",
+    "content": "Whoever commits criminal breach of trust shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
+    "keywords": [
+      "criminal",
+      "imprisonment",
+      "fine"
+    ],
+    "cross_references": []
+  },
+  {
+    "section_number": "499",
+    "section_title": "Defamation",
+    "chapter": "XXI",
+    "chapter_title": "Of Defamation",
+    "content": "Whoever, by words either spoken or intended to be read, or by signs or by visible representations, makes or publishes any imputation concerning any person intending to harm, or knowing or having reason to believe that such imputation will harm, the reputation of such person, is said, except in the cases hereinafter expected, to defame that person.",
+    "keywords": [],
+    "cross_references": []
+  },
+  {
+    "section_number": "500",
+    "section_title": "Punishment for defamation",
+    "chapter": "XXI",
+    "chapter_title": "Of Defamation",
+    "content": "Whoever defames another shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both.",
+    "keywords": [
+      "imprisonment",
+      "fine"
+    ],
+    "cross_references": []
+  }
+]

@@ -1,0 +1,35 @@
+# LegalEagle AI - Ollama Local Version Requirements
+
+# Core LangChain packages
+langchain==0.1.16
+langchain-community==0.0.38
+
+# Ollama integration
+requests==2.31.0
+
+# Vector store and embeddings
+chromadb==0.4.24
+sentence-transformers==2.7.0
+huggingface-hub==0.20.3
+
+# Web framework
+flask==3.0.2
+flask-cors==4.0.0
+
+# Document processing
+pypdf2==3.0.1
+beautifulsoup4==4.12.3
+
+# Search and ML
+rank-bm25==0.2.2
+torch==2.2.1
+transformers==4.39.3
+
+# Utilities
+python-dotenv==1.0.1
+numpy==1.26.4
+pandas==2.2.1
+tqdm==4.66.2
+
+# Optional: For better cross-encoder performance on M3
+accelerate==0.28.0
