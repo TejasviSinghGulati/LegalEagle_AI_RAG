@@ -1,0 +1,13 @@
+{
+  "name": "legaleeagle-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "eslint *.js",
+    "format": "prettier --write *.{js,html,css}",
+    "check": "eslint *.js && prettier --check *.{js,html,css}"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1"
+  }
+}
